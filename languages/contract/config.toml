@@ -1,0 +1,4 @@
+name = "contract"
+grammar = "contract"
+path_suffixes = ["ct"]
+line_comments = ["//"]

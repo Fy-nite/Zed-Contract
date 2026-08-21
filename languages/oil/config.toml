@@ -1,0 +1,4 @@
+name = "ObjectIL"
+grammar = "oil"
+path_suffixes = ["oil"]
+line_comments = ["//"]

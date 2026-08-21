@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target
+
+# Built by Zed when installing as a dev extension
+extension.wasm
+*.wasm
+/grammars
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea
+.vscode

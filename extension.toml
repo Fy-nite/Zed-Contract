@@ -1,0 +1,23 @@
+id = "contract"
+name = "Contract"
+version = "0.0.1"
+schema_version = 1
+authors = ["Kyle Kelley <rgbkrk@gmail.com>"]
+description = "Contract language support for Zed: syntax highlighting for .ct/.oil/.ctproj and the ccl language server"
+repository = "https://github.com/rgbkrk/python-lsp-zed-extension"
+
+[grammars.contract]
+repository = "https://github.com/Fy-nite/tree-sitter-contract"
+rev = "30227984a3329d4742137a0368d7eb437a2aa828"
+
+[grammars.oil]
+repository = "https://github.com/Fy-nite/tree-sitter-oil"
+rev = "b5edee34fac36933d4adbeda1425f8587665d588"
+
+[grammars.ctproj]
+repository = "https://github.com/Fy-nite/tree-sitter-ctproj"
+rev = "2a4b82ca1b48792eb8010902d1474309d4ca69b6"
+
+[language_servers.contract]
+name = "ccl"
+languages = ["contract"]

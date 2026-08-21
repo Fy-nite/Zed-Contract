@@ -1,0 +1,4 @@
+name = "Contract Project"
+grammar = "ctproj"
+path_suffixes = ["ctproj"]
+line_comments = ["//"]
